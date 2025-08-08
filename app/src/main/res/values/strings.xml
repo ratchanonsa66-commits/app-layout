@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">All Layouts Demo</string>
+    <string name="initial_text">กดปุ่มด้านล่างเพื่อเปลี่ยนข้อความ</string>
+    <string name="button_text">เปลี่ยนข้อความ</string>
+    <string name="clicked_text">คุณกดปุ่มแล้ว %1$d ครั้ง!</string>
+
+    <string name="linear_layout">LinearLayout</string>
+    <string name="relative_layout">RelativeLayout</string>
+    <string name="grid_layout">GridLayout</string>
+    <string name="frame_layout">FrameLayout</string>
+    <string name="constraint_layout">ConstraintLayout</string>
+    <string name="main_screen_title">เลือก Layout ที่ต้องการดู</string>
+</resources>
